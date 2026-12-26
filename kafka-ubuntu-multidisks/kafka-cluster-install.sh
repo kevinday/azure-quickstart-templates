@@ -181,7 +181,6 @@ install_zookeeper()
 	zookeeper-3.4.6/bin/zkServer.sh start
 }
 
-# Setup datadisks
 setup_datadisks() {
 
 	MOUNTPOINT="/datadisks/disk1"
@@ -202,7 +201,6 @@ setup_datadisks() {
 	fi
 }
 
-# Install kafka
 install_kafka()
 {
 	cd /usr/local

@@ -175,7 +175,6 @@ install_zookeeper()
 	zookeeper-3.4.6/bin/zkServer.sh start
 }
 
-# Install kafka
 install_kafka()
 {
 	cd /usr/local

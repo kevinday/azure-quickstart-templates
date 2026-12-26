@@ -198,9 +198,7 @@ echo "
 }
 
 
-# Setup haproxy
 setup_haproxy
 
-# Setup keepalived
 setup_keepalived
 
