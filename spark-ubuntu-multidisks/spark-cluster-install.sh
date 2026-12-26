@@ -110,7 +110,6 @@ while getopts :k:m:d:s:h optname; do
   esac
 done
 
-# Setup datadisks
 setup_datadisks() {
 
 	MOUNTPOINT="/datadisks/disk1"
@@ -145,7 +144,6 @@ install_pre()
 	sudo apt-get -y install git
 }
 
-# Install spark
 install_spark()
 {
 	##Second download and install Apache Spark

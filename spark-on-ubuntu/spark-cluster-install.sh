@@ -124,7 +124,6 @@ install_pre()
 	sudo apt-get -y install git
 }
 
-# Install spark
 install_spark()
 {
 	##Second download and install Apache Spark
